@@ -1,0 +1,13 @@
+# 미션 원본 자료(비밀유지 대상)
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
